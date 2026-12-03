@@ -739,7 +739,7 @@
       "env": {
         "PLAYER_PROMPT": "Work one job at a time and say which job you have taken so nobody duplicates it. Look at the board early, name the recipe you are working, and keep the pot and the fryer busy. If your item's next station is across a counter, put it on the counter and say so rather than walking round.",
         "COWORLD_LLM_ENABLED": "true",
-        "COWORLD_LLM_MODEL": "anthropic/claude-haiku-4.5"
+        "COWORLD_LLM_MODEL": "anthropic/claude-haiku-5.5"
       }
     },
     {
