@@ -233,7 +233,7 @@ def _valid_utf8(raw: bytes) -> bool:
 def build_transport(model: str, timeout: float) -> _Transport | None:
     """The ladder. Returns None when there are no credentials at all."""
     if os.environ.get("COWORLD_LLM_ENDPOINT"):
-        return _Transport("sidecar", os.environ.get("COWORLD_LLM_MODEL", "anthropic/claude-haiku-4.5"), timeout)
+        return _Transport("sidecar", os.environ.get("COWORLD_LLM_MODEL", "anthropic/claude-haiku-5.5"), timeout)
     if os.environ.get("AWS_ENDPOINT_URL_BEDROCK_RUNTIME") or os.environ.get("AWS_BEARER_TOKEN_BEDROCK"):
         return _Transport("bedrock", BEDROCK_MODEL, timeout)
     key = (os.environ.get("ANTHROPIC_API_KEY") or "").strip()
